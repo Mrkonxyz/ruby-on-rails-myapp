@@ -10,15 +10,15 @@ mode: "AI Mentor"
 
 ## Branch 03-auth
 ### Checkpoint 1: belongs_to Meaning
-- Explained correctly:
-- Mentioned foreign key:
+- Explained correctly: [✅]
+- Mentioned foreign key: [✅]
 
 ### Checkpoint 2: dependent :destroy
-- Correct answer:
-- Knew about :nullify alternative:
+- Correct answer: [✅]
+- Knew about :nullify alternative: [✅]
 
 ### Checkpoint 3: before_action
-- Explained except clause:
+- Explained except clause: [✅]
 
 ### Interaction Log
 - [11:15] Korn started 03-auth, installed Devise, and hit a NotNullViolation in migration.
@@ -45,6 +45,21 @@ mode: "AI Mentor"
 - [11:37] interaction: Korn added the relationships. Instructed him to lock down the controller with before_action.
 - [11:37] type: how-to
 - [11:37] independence: tried-first
+- [11:41] interaction: Korn saw the login page success. However, he accidentally removed 'set_post' in the controller.
+- [11:41] type: bug
+- [11:41] independence: tried-first
+- [11:42] interaction: Explained how to fix the controller by putting back 'set_post' and using current_user.posts.build in the create action.
+- [11:42] type: how-to
+- [11:42] independence: asked-directly
+- [11:44] interaction: Explained why current_user.posts.build is more secure than Post.new. Finished 03-auth.
+- [11:44] type: why
+- [11:44] independence: tried-first
+- [11:48] interaction: Clarified that Post.all still shows everyone's posts and current_user.posts.build ensures ownership. Prepped for 04-publish-rules rules.
+- [11:48] type: why
+- [11:48] independence: tried-first
+- [11:51] interaction: Korn asked why login failed (401). Reminded him to Sign up first and suggested cd .. before git switch.
+- [11:51] type: how-to
+- [11:51] independence: asked-directly
 
 ### Branch Summary
 - started: "11:15"
